@@ -1,7 +1,7 @@
 /**
  * Banco de palavras secretas (5 letras, sem acento).
  * Para aumentar a lista, basta acrescentar palavras aqui — o teste
- * "words.test.js" garante que todas continuam válidas.
+ * "words.test" garante que todas continuam válidas.
  */
 export const SECRET_WORDS = [
   'ABRIR', 'ACASO', 'AFETO', 'AGUDO', 'ALADO', 'ALTAR', 'AMIGO', 'ANDAR', 'ANIMO', 'APOIO',
