@@ -1,0 +1,22 @@
+{
+  "name": "cinco-letras",
+  "version": "1.0.0",
+  "description": "Jogo web de adivinhar palavras de 5 letras, com back-end em Node.js que guarda a palavra secreta e o ranking.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinco Letras</title>
+  <meta name="description" content="Adivinhe a palavra secreta de 5 letras em até 6 tentativas.">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Cinco<span>Letras</span></h1>
+    <button id="new-game-button" class="button button--ghost" type="button">Nova partida</button>
+  </header>
+
+  <main class="layout">
+    <section class="game" aria-label="Jogo">
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <div id="board" class="board" aria-label="Tabuleiro"></div>
+      <div id="keyboard" class="keyboard" aria-label="Teclado"></div>
+    </section>
+
+    <aside class="ranking" aria-labelledby="ranking-title">
+      <h2 id="ranking-title">Liderança</h2>
+      <ol id="ranking-list" class="ranking__list"></ol>
+    </aside>
+  </main>
+
+  <dialog id="end-dialog" class="dialog">
+    <h2 id="end-title"></h2>
+    <p id="end-text"></p>
+    <form id="score-form" class="score-form">
+      <label for="player-name">Seu nome para o ranking</label>
+      <input id="player-name" name="playerName" maxlength="15" minlength="2" required autocomplete="nickname">
+      <button class="button" type="submit">Salvar pontuação</button>
+    </form>
+    <button id="play-again-button" class="button button--ghost" type="button">Jogue de novo mofio</button>
+  </dialog>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
